@@ -13,6 +13,8 @@ import {
 } from
 "https://www.gstatic.com/firebasejs/12.17.1/firebase-database.js";
 
+forceLongPolling();
+
 
 const firebaseConfig = {
     apiKey: "AIzaSyB5L8c5GpogxXHPa2jK_RDdjNz23-I31Ow",
