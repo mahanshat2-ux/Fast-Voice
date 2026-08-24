@@ -1,0 +1,67 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.app {
+    width: min(600px, 92%);
+    margin: 60px auto;
+    text-align: center;
+}
+
+h1 {
+    color: #e00000;
+    font-size: 42px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    background: #222;
+    border: 1px solid #555;
+    color: white;
+    border-radius: 8px;
+}
+
+button {
+    padding: 14px 22px;
+    margin: 6px;
+    background: #222;
+    color: white;
+    border: 1px solid #e00000;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e00000;
+}
+
+#rooms {
+    margin-top: 20px;
+}
+
+.room {
+    padding: 15px;
+    margin: 8px 0;
+    background: #1d1d1d;
+    border-radius: 8px;
+}
+
+.hidden {
+    display: none;
+}
+
+#roomPanel {
+    margin-top: 30px;
+    padding: 20px;
+    background: #1b1b1b;
+    border-radius: 12px;
+}

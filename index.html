@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Rooms</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <h1>VOICE ROOMS</h1>
+
+    <input id="username" placeholder="Your name">
+
+    <div class="buttons">
+        <button id="hostBtn">HOST ROOM</button>
+        <button id="joinBtn">JOIN ROOM</button>
+    </div>
+
+    <h2>ROOMS</h2>
+
+    <div id="rooms"></div>
+
+    <div id="roomPanel" class="hidden">
+
+        <h2 id="roomTitle"></h2>
+
+        <p>Room ID:</p>
+        <strong id="roomId"></strong>
+
+        <h3>Users</h3>
+        <div id="users"></div>
+
+        <button id="micBtn">MIC ON</button>
+        <button id="leaveBtn">LEAVE</button>
+
+    </div>
+
+</div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
