@@ -6,8 +6,10 @@ import {
     ref,
     push,
     set,
+    update,
+    remove,
     onValue,
-    remove
+    onDisconnect
 } from
 "https://www.gstatic.com/firebasejs/12.17.1/firebase-database.js";
 
@@ -15,6 +17,7 @@ import {
 const firebaseConfig = {
     apiKey: "AIzaSyB5L8c5GpogxXHPa2jK_RDdjNz23-I31Ow",
     authDomain: "fast-voice.firebaseapp.com",
+    databaseURL: "https://fast-voice-default-rtdb.firebaseio.com/",
     projectId: "fast-voice",
     storageBucket: "fast-voice.firebasestorage.app",
     messagingSenderId: "427306623469",
