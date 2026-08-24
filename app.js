@@ -284,3 +284,15 @@ leaveBtn.onclick = async () => {
     currentUser =
         null;
 };
+
+console.log("APP STARTED");
+
+set(ref(db, "test"), {
+    message: "hello"
+})
+.then(() => {
+    console.log("FIREBASE WORKS");
+})
+.catch((error) => {
+    console.error("FIREBASE ERROR:", error);
+});
